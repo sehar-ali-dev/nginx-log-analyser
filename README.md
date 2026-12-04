@@ -11,4 +11,6 @@ A command-line Bash script that parses Nginx access logs using `awk`, `sort`, `u
 ## Usage
 ```bash
 chmod +x log-analyser.sh
-./log-analyser.sh <path-to-log-file>
+./log-analyser.sh <path-to-log-file
+
+
