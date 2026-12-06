@@ -17,5 +17,4 @@ chmod +x log-analyser.sh
 
 
 
-## Project URL
-https://roadmap.sh/projects/nginx-log-analyser
+https://roadmap.sh/projects/nginx-log-analysergitadd
